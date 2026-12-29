@@ -7,7 +7,11 @@ App Android pensada para edições portuguesas, que funciona com livros em qualq
 
 ## Descarregar
 
-Abre a página de [versões](../../releases/latest) e descarrega o ficheiro `.apk` mais recente. Para atualizar, instala a versão nova por cima da antiga e os teus livros ficam.
+**[⬇ Descarregar o KoScope.apk](https://github.com/Koscope-app/KoScope/releases/latest/download/KoScope.apk)** (versão mais recente)
+
+Para atualizar, instala a versão nova por cima da antiga e os teus livros ficam.
+
+**Google Play:** brevemente.
 
 ## O que faz
 
@@ -31,6 +35,7 @@ O KoScope é gratuito para uso pessoal, mas **não é código aberto**: este rep
 
 **Your library and your KOReader reading, in one place.** An Android app built for Portuguese editions that works with books in any language.
 
-- **Download:** get the latest `.apk` from [Releases](../../releases/latest). Install new versions over the old one; your books stay.
+- **Download:** [KoScope.apk](https://github.com/Koscope-app/KoScope/releases/latest/download/KoScope.apk) (latest version). Install new versions over the old one; your books stay.
+- **Google Play:** coming soon.
 - **Help:** open an [issue](../../issues).
 - **Licence:** free for personal use, not open source. This repository only holds the app's releases. See the [terms of use](LICENSE.md) and the [privacy policy](https://koscope-app.github.io/privacidade.html#english).
